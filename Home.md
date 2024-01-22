@@ -1,4 +1,4 @@
-**Welkom!**
+**Welkom!** bij mijn project voor Q42. Dit is een opdracht voor school (Sprint 6).
 
 ## Navigatie
 * [1. Analyseren 🔎](https://github.com/OvenMagnetron/the-startup-responsive-interactieve-website/wiki/1.-Analyseren-%F0%9F%94%8E)
